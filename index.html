@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ポートフォリオ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-p-simple.svg">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-p-simple.svg">
+    <meta name="description" content="AIアプリ開発者のポートフォリオサイト。教育や革新的なユーザー体験を提供するAIアプリを開発しています。">
+</head>
+<body>
+    <div class="wave-container">
+        <div class="wave"></div>
+        <div class="wave"></div>
+        <div class="wave"></div>
+    </div>
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-outline"></div>
+
+    <header class="glass-nav">
+        <div class="logo masked-text">Portfolio</div>
+        <button class="mobile-menu-toggle" aria-label="メニューを開く">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#about" class="nav-item interactive">About</a></li>
+                <li><a href="#skills" class="nav-item interactive">Skills</a></li>
+                <li><a href="#tech-docs" class="nav-item interactive">Tech Docs</a></li>
+                <li><a href="#contact" class="nav-item interactive">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero parallax" data-speed="0.5">
+        <h1 class="masked-text fade-in-section">Tsuyoshi Tanaka</h1>
+        <p class="fade-in-section">AIを通じて<br>教育や革新的なユーザー体験を提供することに<br>情熱を持っています。</p>
+        <a href="#projects" class="cta-button interactive fade-in-section">→作品を見る</a>
+    </section>
+
+    <section id="about" class="section">
+        <h2 class="section-title masked-text fade-in-section">About Me</h2>
+        <div class="about-content glass-card fade-in-section">
+            <p>AIアプリケーション開発に特化したエンジニアです。<br>
+            教育分野におけるAI活用や、ユーザー体験の向上に情熱を持って取り組んでいます。</p>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <h2 class="section-title masked-text fade-in-section">Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card tilt-card fade-in-section">
+                <i class="fas fa-brain"></i>
+                <h3>使用ツール</h3>
+                <br>
+                <div class="tech-tags-container">
+                    <span class="tech-tag">Gemini</span>
+                    <span class="tech-tag">chat GPT</span>
+                    <span class="tech-tag">Notion</span>
+                    <span class="tech-tag">Cursor</span>
+                    <span class="tech-tag">GitHubCopilot</span>
+                    <span class="tech-tag">Genspark</span>
+                    <span class="tech-tag">NoteBookLM</span>
+                    <span class="tech-tag">VMagicMirror</span>
+                    <span class="tech-tag">AivisSpeech</span>
+                    <span class="tech-tag">Canva</span>
+                </div>
+            </div>
+            <div class="skill-card tilt-card fade-in-section">
+                <i class="fas fa-code"></i>
+                <h3>Frontend</h3>
+                <br>
+                <div class="tech-tags-container">
+                <span class="tech-tag">HTML/CSS/JavaScript</span>
+                <span class="tech-tag">React</span>
+                </div>
+            </div>
+            <div class="skill-card tilt-card fade-in-section">
+                <i class="fas fa-server"></i>
+                <h3>Backend</h3>
+                <br>
+                <div class="tech-tags-container">
+                    <span class="tech-tag">flask</span>
+                    <span class="tech-tag">Cloud Run</span>
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Node.js</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <div class="tech-docs-block">
+            <h3 class="tech-docs-title masked-text fade-in-section">Technical Docs</h3>
+            <div class="tech-doc-intro glass-card fade-in-section">
+                <p style="text-align:center;">個人開発による各プロジェクトのアーキテクチャ・技術スタックを表示しています。</p>
+            </div>
+
+            <div class="tech-doc-list">
+                <details class="tech-doc-card fade-in-section" open>
+                    <summary>
+                        <span class="tech-doc-title">1. 3D AIアシスタント</span>
+                        <span class="tech-doc-meta">Gemini / Python / VMagicMirror</span>
+                    </summary>
+                    <div class="tech-doc-body">
+                        <div class="tech-doc-media-slot">https://www.youtube.com/watch?v=33WQF8igPFY</div>
+                        <p>Geminiと3Dアバターを連携させた対話型アシスタント。音声認識・合成・外部サービス連携を統合し、天気やニュースをリアルタイムに案内します。</p>
+                        <div class="tech-doc-tags">
+                            <span class="tech-tag">Gemini API</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">faster_whisper</span>
+                            <span class="tech-tag">AivisSpeech</span>
+                            <span class="tech-tag">flask</span>
+                            <span class="tech-tag">VMagicMirror</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link interactive">Coming Soon</a>
+                        </div>
+                        <div class="tech-doc-section">
+                            <h3>Architecture</h3>
+                            <pre class="tech-diagram">
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│ 3D Frontend     │    │ Flask Backend   │    │ Gemini API      │
+│ (VMagicMirror)  │◄──►│ (音声/制御API)    │◄──►│ (応答生成)        │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+        │                       │                       │
+        ▼                       ▼                       ▼
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│ faster_whisper  │    │ AivisSpeech     │    │ 外部サービスAPI    │
+│ (音声認識)       │    │ (音声合成)        │    │ (天気/ニュース等)   │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+                            </pre>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="tech-doc-card fade-in-section">
+                    <summary>
+                        <span class="tech-doc-title">2. Brain Function & Social Humanity Hexagraph</span>
+                        <span class="tech-doc-meta">Next.js / Chart.js / Gemini</span>
+                    </summary>
+                    <div class="tech-doc-body">
+                        <div class="tech-doc-media-slot">assets/スクリーンショット 2025-05-24 222608.png</div>
+                        <p>質問回答や履歴書データをもとに脳機能と社会性を6軸グラフで可視化。Geminiが強み・課題の分析レポートを生成し、履歴比較やPDF/CSVエクスポートを提供します。</p>
+                        <div class="tech-doc-tags">
+                            <span class="tech-tag">HTML/CSS/JavaScript</span>
+                            <span class="tech-tag">Chart.js</span>
+                            <span class="tech-tag">Gemini API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://brain-function-hexagraph-social-humanity-hexagraph-ver2.vercel.app" class="project-link interactive" target="_blank" rel="noopener noreferrer">Vercel</a>
+                        </div>
+                        <div class="tech-doc-section">
+                            <h3>Architecture</h3>
+                            <pre class="tech-diagram">
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│ Next.js Frontend│    │ Analysis Engine │    │ Gemini API      │
+│ (可視化UI)        │◄──►│ (回答解析)        │◄──►│ (レポート生成)     │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+        │                       │                       │
+        ▼                       ▼                       ▼
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│ Chart.js        │    │ Storage Layer   │    │ File Uploader   │
+│ (ヘキサグラフ表示) │    │ (履歴管理)        │    │ (履歴書解析)       │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+                            </pre>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="tech-doc-card fade-in-section">
+                    <summary>
+                        <span class="tech-doc-title">3. AutoSceneEditor</span>
+                        <span class="tech-doc-meta">React Native / Cloud Vision / Gemini</span>
+                    </summary>
+                    <div class="tech-doc-body">
+                        <div class="tech-doc-media-slot">assets/IMG_1113.png</div>
+                        <p>Cloud Vision APIで抽出したラベルと位置情報をもとにGemini 2.0 Flashがシーン説明を生成。テンプレート保存と再編集に対応し、演出スクリプト作成を効率化します。</p>
+                        <div class="tech-doc-tags">
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">Expo</span>
+                            <span class="tech-tag">Cloud Vision API</span>
+                            <span class="tech-tag">Gemini 2.0 Flash</span>
+                            <span class="tech-tag">AsyncStorage</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link interactive">Coming Soon</a>
+                        </div>
+                        <div class="tech-doc-section">
+                            <h3>Architecture</h3>
+                            <pre class="tech-diagram">
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│ React Native UI │    │ Scene Builder   │    │ AI Orchestrator │
+│ (Expo)          │◄──►│ (編集/プレビュー)  │◄──►│ (プロンプト制御)   │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+        │                       │                       │
+        ▼                       ▼                       ▼
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│ Cloud Vision API│    │ AsyncStorage    │    │ Gemini 2.0 Flash│
+│ (画像解析)       │    │ (テンプレ保存)    │    │ (テキスト生成)    │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+                            </pre>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="tech-doc-card fade-in-section">
+                    <summary>
+                        <span class="tech-doc-title">4. SnapCook</span>
+                        <span class="tech-doc-meta">React Native / Vision API / GPT-4</span>
+                    </summary>
+                    <div class="tech-doc-body">
+                        <p>食材写真からVision APIで素材を抽出し、GPT-4がレシピを自動生成するモバイルアプリ。85%超の認識精度と日本語最適化を実現。</p>
+                        <div class="tech-doc-tags">
+                            <span>React Native</span>
+                            <span>Expo</span>
+                            <span>Google Vision API</span>
+                            <span>OpenAI GPT-4</span>
+                            <span>TypeScript</span>
+                        </div>
+                        <div class="tech-doc-section">
+                            <h3>Architecture</h3>
+                            <pre class="tech-diagram">
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│  React Native   │    │  Camera Module  │    │  Vision API     │
+│  (UI Layer)     │◄──►│  (画像取得)      │◄──►│  (食材認識)      │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+        │                       │                       │
+        ▼                       ▼                       ▼
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│  Navigation     │    │  Image Process  │    │  GPT-4 API      │
+│  (画面遷移)      │    │  (画像処理)      │    │  (レシピ生成)    │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+                            </pre>
+                        </div>
+                        <div class="tech-doc-section">
+                            <h3>Key Points</h3>
+                            <ul>
+                                <li>confidence 0.6以上のみ採用するフィルタリングで高精度化</li>
+                                <li>食材名を正規化し重複判定するロジックで95%以上重複排除</li>
+                                <li>AsyncStorageでレシピ履歴とローカルキャッシュを管理</li>
+                            </ul>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="tech-doc-card fade-in-section">
+                    <summary>
+                        <span class="tech-doc-title">5. LLMマルチ会話システム</span>
+                        <span class="tech-doc-meta">Python / Streamlit / ChatGPT &amp; Claude &amp; Gemini</span>
+                    </summary>
+                    <div class="tech-doc-body">
+                        <div class="tech-doc-media-slot">assets/スクリーンショット 2025-06-07 20.52.14.png</div>
+                        <p>3つのLLMが自律的に議論し、コストとトークン使用量を監視しながら会話ログを生成する観察ツール。</p>
+                        <div class="tech-doc-tags">
+                            <span>Python</span>
+                            <span>Streamlit</span>
+                            <span>OpenAI API</span>
+                            <span>Anthropic API</span>
+                            <span>Google Gemini API</span>
+                        </div>
+                        <div class="tech-doc-section">
+                            <h3>Architecture</h3>
+                            <pre class="tech-diagram">
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│   Streamlit UI  │    │  LLM Manager    │    │  Cost Monitor   │
+│   (観察画面)     │◄──►│  (AI管理)       │◄──►│  (コスト監視)    │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+        │                       │                       │
+        ▼                       ▼                       ▼
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│  Logger         │    │  API Services   │    │  Token Counter  │
+│  (ログ管理)      │    │  (3社API連携)    │    │  (使用量管理)    │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+                            </pre>
+                        </div>
+                        <div class="tech-doc-section">
+                            <h3>Key Points</h3>
+                            <ul>
+                                <li>LLMごとに会話順序をランダム化し自然な議論を再現</li>
+                                <li>tiktokenでトークンコストを可視化し費用の自動停止を実装</li>
+                                <li>ログをCSV/JSONとしてエクスポートし、分析に再利用</li>
+                            </ul>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="tech-doc-card fade-in-section">
+                    <summary>
+                        <span class="tech-doc-title">6. Love Type App</span>
+                        <span class="tech-doc-meta">Next.js 15 / React 19 / Tailwind / Gemini</span>
+                    </summary>
+                    <div class="tech-doc-body">
+                        <p>恋愛タイプ診断とAI分析を行うWebアプリ。最新のNext.jsとReact 19を採用し、高速ビルドとApp Router構成を活用。</p>
+                        <div class="tech-doc-tags">
+                            <span>Next.js</span>
+                            <span>React 19</span>
+                            <span>TypeScript</span>
+                            <span>Tailwind CSS</span>
+                            <span>Zustand</span>
+                            <span>Gemini API</span>
+                        </div>
+                        <div class="tech-doc-section">
+                            <h3>Architecture</h3>
+                            <pre class="tech-diagram">
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│ Next.js App     │    │ Zustand Store   │    │ Gemini API      │
+│ (App Router)    │◄──►│ (状態管理)       │◄──►│ (診断分析)       │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+        │                       │                       │
+        ▼                       ▼                       ▼
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│ Tailwind UI     │    │ Stable Diffusion│    │ Vercel Functions│
+│ (UIレイヤー)      │    │ (アイコン生成)     │    │ (OG画像生成)    │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+                            </pre>
+                        </div>
+                        <div class="tech-doc-section">
+                            <h3>Key Points</h3>
+                            <ul>
+                                <li>Zustandで診断ロジックとUI状態をシンプルに管理</li>
+                                <li>GeminiとStable Diffusion APIで診断結果とアイコン画像を自動生成</li>
+                                <li>Vercel OGを用いたシェア用OG画像の動的生成</li>
+                            </ul>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="tech-doc-card fade-in-section">
+                    <summary>
+                        <span class="tech-doc-title">7. Gallery App</span>
+                        <span class="tech-doc-meta">Flutter / Provider / SQLite / Lottie</span>
+                    </summary>
+                    <div class="tech-doc-body">
+                        <p>高品質アニメーションとローカル永続化を備えたギャラリーアプリ。Providerで状態管理し、Lottie/RiveでUIアニメーションを実装。</p>
+                        <div class="tech-doc-tags">
+                            <span>Flutter</span>
+                            <span>Provider</span>
+                            <span>SQLite</span>
+                            <span>Lottie</span>
+                            <span>Rive</span>
+                        </div>
+                        <div class="tech-doc-section">
+                            <h3>Architecture</h3>
+                            <pre class="tech-diagram">
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│   Flutter UI    │    │  Provider       │    │  SQLite         │
+│   (Widget Tree) │◄──►│  (状態管理)      │◄──►│  (データ永続化)  │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+        │                       │                       │
+        ▼                       ▼                       ▼
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│  Lottie/Rive    │    │  Image Picker   │    │  File Manager   │
+│  (アニメーション) │    │  (画像取得)      │    │  (ファイル管理)  │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+                            </pre>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="tech-doc-card fade-in-section">
+                    <summary>
+                        <span class="tech-doc-title">8. デジタル付箋アプリ</span>
+                        <span class="tech-doc-meta">Electron / React / TypeScript</span>
+                    </summary>
+                    <div class="tech-doc-body">
+                        <p>Electronで構築したデスクトップ付箋アプリ。複数メモをドラッグ＆リサイズでき、electron-storeで永続化。</p>
+                        <div class="tech-doc-tags">
+                            <span>Electron</span>
+                            <span>React</span>
+                            <span>TypeScript</span>
+                            <span>electron-store</span>
+                            <span>UUID</span>
+                        </div>
+                        <div class="tech-doc-section">
+                            <h3>Architecture</h3>
+                            <pre class="tech-diagram">
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│ Electron Main   │    │ React Renderer  │    │ electron-store  │
+│ (メインプロセス)   │◄──►│ (UI/状態管理)     │◄──►│ (データ永続化)   │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+        │                       │                       │
+        ▼                       ▼                       ▼
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│ IPC Channels    │    │ Shortcuts/Tray │    │ UUID Service    │
+│ (プロセス間通信)  │    │ (操作補助)       │    │ (識別子生成)     │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+                            </pre>
+                        </div>
+                        <div class="tech-doc-section">
+                            <h3>Key Points</h3>
+                            <ul>
+                                <li>メモ位置・サイズ・階層をelectron-storeに保存し起動時に復元</li>
+                                <li>ショートカット操作と通知連携でタスク管理を効率化</li>
+                                <li>TypeScriptでIPC通信と状態更新を型安全に実装</li>
+                            </ul>
+                        </div>
+                    </div>
+                </details>
+            </div>
+
+        <div class="tech-summary-grid fade-in-section">
+            <div class="tech-summary-card glass-card">
+                <h3>技術スタック総括</h3>
+                <div class="tech-summary-table">
+                        <h4>フロントエンド</h4>
+                        <ul>
+                            <li><strong>SwiftUI</strong> — macOSネイティブ開発</li>
+                            <li><strong>React Native</strong> — モバイルクロスプラットフォーム</li>
+                            <li><strong>Next.js</strong> — Webアプリ設計</li>
+                            <li><strong>Flutter</strong> — クロスプラットフォームUI</li>
+                            <li><strong>TypeScript</strong> — 型安全な開発基盤</li>
+                            <li><strong>Tailwind CSS</strong> — ユーティリティファーストCSS</li>
+                        </ul>
+                        <h4>AI / ML</h4>
+                        <ul>
+                            <li><strong>OpenAI GPT-4</strong> — 自然言語処理</li>
+                            <li><strong>Gemini 2.5 Flash</strong> — マルチモーダルAI</li>
+                            <li><strong>Anthropic Claude</strong> — 高品質対話モデル</li>
+                            <li><strong>Google Vision API</strong> — 画像認識</li>
+                            <li><strong>Speech Framework</strong> — 音声認識・合成</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="tech-summary-card glass-card">
+                    <h3>AI技術への取り組み</h3>
+                    <ul>
+                        <li><strong>マルチモーダル活用</strong> — 画像・音声・言語処理を統合</li>
+                        <li><strong>API統合経験</strong> — OpenAI / Gemini / Claude / Visionの併用</li>
+                        <li><strong>システム設計</strong> — コスト監視やエラーフォールバックを実装</li>
+                        <li><strong>実用化</strong> — 画像認識85%超、音声リアルタイム応答など結果に直結</li>
+                    </ul>
+                </div>
+
+                <div class="tech-summary-card glass-card">
+                    <h3>開発実績・成果</h3>
+                    <ul>
+                        <li><strong>プラットフォーム</strong> — macOS / iOS / Android / Web / Desktop</li>
+                        <li><strong>AI技術</strong> — 7種類以上のAI技術をプロジェクトに実装</li>
+                        <li><strong>パフォーマンス</strong> — API応答2秒以内、エラー率1%以下を維持</li>
+                        <li><strong>ユーザビリティ</strong> — 音声操作・視覚フィードバックでUX向上</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2 class="section-title masked-text fade-in-section">Contact</h2>
+        <div class="contact-container glass-card fade-in-section">
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">お名前</label>
+                    <input type="text" id="name" name="name" required class="interactive">
+                </div>
+                <div class="form-group">
+                    <label for="email">メールアドレス</label>
+                    <input type="email" id="email" name="email" required class="interactive">
+                </div>
+                <div class="form-group">
+                    <label for="message">メッセージ</label>
+                    <textarea id="message" name="message" required class="interactive"></textarea>
+                </div>
+                <button type="submit" class="submit-button interactive">送信する</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com/FinalJapan" class="social-link interactive" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://x.com/ai_app1018" class="social-link interactive" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-x-twitter"></i>
+            </a>
+        </div>
+        <p>&copy; 2025 Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
