@@ -16,6 +16,8 @@
         <div class="wave"></div>
         <div class="wave"></div>
     </div>
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-outline"></div>
 
     <header class="glass-nav">
         <div class="logo masked-text">Portfolio</div>
@@ -31,17 +33,15 @@
 
     <section class="hero parallax" data-speed="0.5">
         <h1 class="masked-text fade-in-section" style="font-size: 3.5rem;">Tsuyoshi Tanaka</h1>
-        <p class="fade-in-section" style="font-size: 1.2rem;">AIを活用し<br>教育やアプリ開発、業務改善などユーザー体験の改善を<br>目標にしております</p>
+        <p class="fade-in-section" style="font-size: 1.2rem;">AIを使用したアプリの開発を<br>しています。</p>
         <a href="#projects" class="cta-button interactive fade-in-section" style="font-size: 1.7rem; background: linear-gradient(45deg, #ff6b6b, #4ecdc4); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;"><br>→作品を見る</a>
     </section>
 
     <section id="about" class="section">
         <h2 class="section-title masked-text fade-in-section">About Me</h2>
-        <div class="about-content glass-card fade-in-section">
-            <p>株式会社すかいらーくでアプリ運用の業務をしております<br>
-                その傍ら、AIを活用しWEBアプリケーションの開発を行い<br>
-                AIツールやAIエージェントの情報を普段からキャッチアップしております<br>
-                AI活用による業務改善や教育、開発をしていきたいと思っています</p>
+        <div class="about-content glass-card fade-in-section" style="text-align: center;">
+            <p>1996/10/18 <br>
+            東京都国分寺市出身</p>
         </div>
     </section>
 
@@ -89,123 +89,141 @@
 
     <section id="projects" class="section">
         <h2 class="section-title masked-text fade-in-section">Projects</h2>
-        <div class="projects-grid">
-            <div class="project-card main-project fade-in-section">
-                <div class="video-container">
-                    <iframe src="https://www.youtube.com/embed/33WQF8igPFY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                </div>
-                
-                <div class="project-info">
-                    <h3>3D AIアシスタント</h3>
-                    <h2>開発期間：約一か月</h2>
-                    <p>Geminiと3Dモデルを組み合わせた次世代の対話型アシスタントです。<br>
-                    リアルタイムの天気情報取得、ニュース取得、ウェブページコンテンツの要約の機能があります。</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Gemini API</span>
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">faster_whisper</span>
-                        <span class="tech-tag">AivisSpeech</span>
-                        <span class="tech-tag">flask</span>
-                        <span class="tech-tag">VMagicMirror</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" class="project-link interactive">GitHub</a>
-                    </div>
-                </div>
+        <div class="projects-interface fade-in-section">
+            <!-- Sidebar -->
+            <div class="projects-sidebar">
+                <button class="project-tab active" onclick="switchProject(event, 'proj-1')">
+                    <i class="fas fa-robot"></i> 3D AIアシスタント
+                </button>
+                <button class="project-tab" onclick="switchProject(event, 'proj-2')">
+                    <i class="fas fa-brain"></i> Hexagraph
+                </button>
+                <button class="project-tab" onclick="switchProject(event, 'proj-3')">
+                    <i class="fas fa-camera"></i> AutoSceneEditor
+                </button>
+                <button class="project-tab" onclick="switchProject(event, 'proj-4')">
+                    <i class="fas fa-comments"></i> LLMマルチ会話システム
+                </button>
+                <button class="project-tab" onclick="switchProject(event, 'proj-5')">
+                    <i class="fas fa-tasks"></i> ガントチャート
+                </button>
             </div>
 
-            
-            <div class="project-card fade-in-section">
-                <div class="project-image">
-                    <img src="assets\スクリーンショット 2025-05-24 222608.png" alt="ヘキサグラフ">
-                </div>
-                <div class="project-info">
-                    <h3>Brain Function & Social Humanity Hexagraph</h3>
-                    <h2>開発期間：約一週間</h2>
-                    <p>脳機能と社会的能力分析し視覚化できるWebアプリケーション。<br>
-                    質問に回答し、その回答に応じてAIが分析を行います。履歴書、職務経歴書のデータをアップロードすることでの分析も可能です。<br>
-                    結果をダウンロードすることが出来ます。</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">HTML/CSS/JavaScript</span>
-                        <span class="tech-tag">Chart.js</span>
-                        <span class="tech-tag">Gemini API</span>
+            <!-- Content Area -->
+            <div class="projects-content-area">
+                <!-- Project 1 -->
+                <div id="proj-1" class="project-content active">
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/33WQF8igPFY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                     </div>
-                    <div class="project-links">
-                        <a href="https://brain-function-hexagraph-social-humanity-hexagraph-ver2.vercel.app" class="project-link interactive" target="_blank" rel="noopener noreferrer">Vercel</a>
+                    <div class="project-info">
+                        <h3>3D AIアシスタント</h3>
+                        <h2>開発期間：約一か月</h2>
+                        <p>Geminiと3Dモデルを組み合わせた次世代の対話型アシスタントです。<br>
+                        リアルタイムの天気情報取得、ニュース取得、ウェブページコンテンツの要約の機能があります。</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Gemini API</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">faster_whisper</span>
+                            <span class="tech-tag">AivisSpeech</span>
+                            <span class="tech-tag">flask</span>
+                            <span class="tech-tag">VMagicMirror</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link interactive">GitHub</a>
+                        </div>
                     </div>
                 </div>
-            </div>
 
-            
-            <div class="project-card fade-in-section">
-                <div class="project-image">
-                    <img src="assets/スクリーンショット 2025-06-07 20.52.14.png" alt="AI会話">
-                </div>
-                <div class="project-info">
-                    <h3>AIConversation</h3>
-                    <h2>開発期間：約一週間</h2>
-                    <p>AI同士を会話させ、議論を行うWebアプリケーション。<br>
-                    議題を設定し、その議題に応じてAIが会話を行います。<br>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Streamlit</span>
-                        <span class="tech-tag">chatGPT</span>
-                        <span class="tech-tag">Gemini</span>
-                        <span class="tech-tag">Claude</span>
+                <!-- Project 2 -->
+                <div id="proj-2" class="project-content">
+                    <div class="project-image">
+                        <img src="assets\スクリーンショット 2025-05-24 222608.png" alt="ヘキサグラフ">
                     </div>
-                    <div class="project-links">
-                        <a href="https://aiconversationverapp-amnxtmbpg5wtakzvm6srvd.streamlit.app/" class="project-link interactive" target="_blank" rel="noopener noreferrer">Streamlit</a>
+                    <div class="project-info">
+                        <h3>Brain Function & Social Humanity Hexagraph</h3>
+                        <h2>開発期間：約一週間</h2>
+                        <p>脳機能と社会的能力分析し視覚化できるWebアプリケーション。<br>
+                        質問に回答し、その回答に応じてAIが分析を行います。履歴書、職務経歴書のデータをアップロードすることでの分析も可能です。<br>
+                        結果をダウンロードすることが出来ます。</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">HTML/CSS/JavaScript</span>
+                            <span class="tech-tag">Chart.js</span>
+                            <span class="tech-tag">Gemini API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://brain-function-hexagraph-social-humanity-hexagraph-ver2.vercel.app" class="project-link interactive" target="_blank" rel="noopener noreferrer">Vercel</a>
+                        </div>
                     </div>
                 </div>
-            </div>
 
-            
-            <div class="project-card fade-in-section">
-                <div class="project-image">
-                    <img src="assets/スクリーンショット 2025-05-18 004029.png" alt="AI学習アプリ">
-                </div>
-                <div class="project-info">
-                    <h3>PP - AIパーソナル学習</h3>
-                    <h2>開発期間：約二日</h2>
-                    <p>AIが問題を自動生成。<br>
-                    記憶による学習効率低下を防ぎ、効率的な学習をサポートします。<br>学習ログに正答率を記録、正答率の悪い問題を重点的に学習できます。</p>
-                    <br>
-                    <p>歴史、数学、英語、国語、理科の5教科に対応予定</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Streamlit</span>
-                        <span class="tech-tag">SQLite</span>
+                <!-- Project 3 -->
+                <div id="proj-3" class="project-content">
+                    <div class="project-image">
+                        <img src="assets/IMG_1113.png" alt="キャプションカメラ">
                     </div>
-                    <div class="project-links">
-                        <a href="https://ppver2-thwgrzvj7lxpmfzqvqv4cn.streamlit.app/" class="project-link interactive" target="_blank" rel="noopener noreferrer">開発中</a>
+                    <div class="project-info">
+                        <h3>AutoSceneEditor</h3>
+                        <h2>開発期間：約一週間</h2>
+                        <p>Cloud Vision APIで抽出したラベルと位置情報をもとにGemini 2.0 Flashがシーン説明を生成。<br>テンプレート保存と再編集に対応し、演出スクリプト作成を効率化します。</p>
+                        <br>
+                        <div class="tech-stack">
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">Expo</span>
+                            <span class="tech-tag">Cloud Vision API</span>
+                            <span class="tech-tag">Gemini 2.0 Flash</span>
+                            <span class="tech-tag">AsyncStorage</span>
+                        </div>
                     </div>
                 </div>
-            </div>
 
-            
-
-            <div class="project-card fade-in-section">
-                <div class="project-image">
-                    <img src="assets/スクリーンショット 2025-05-14 230604.png" alt="ガントチャート">
-                </div>
-                <div class="project-info">
-                    <h3>ガントチャート作成アプリ</h3>
-                    <h2>開発期間：約一週間</h2>
-                    <p>直感的な操作で簡単にガントチャートを作成できるWebアプリケーション。
-                    プロジェクト管理をよりシンプルかつ効率的にします。
-                    ドラッグ＆ドロップでタスクの編集が可能で、進捗状況もリアルタイムで更新できます。</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">HTML/CSS/JavaScript</span>
+                <!-- Project 4 -->
+                <div id="proj-4" class="project-content">
+                    <div class="project-image">
+                        <img src="assets/スクリーンショット 2025-06-07 20.52.14.png" alt="LLM会話">
                     </div>
-                    <div class="project-links">
-                        <a href="#" class="project-link interactive">GitHub</a>
+                    <div class="project-info">
+                        <h3>LLMマルチ会話システム</h3>
+                        <h2>開発期間：約一週間</h2>
+                        <p>Cloud Vision APIで抽出したラベルと位置情報をもとにGemini 2.0 Flashがシーン説明を生成。<br>テンプレート保存と再編集に対応し、演出スクリプト作成を効率化します。</p>
+                        <br>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Streamlit</span>
+                            <span class="tech-tag">OpenAI API</span>
+                            <span class="tech-tag">Anthropic API</span>
+                            <span class="tech-tag">Google Gemini API</span>
+                        </div>
+                        
+                        <div class="project-links">
+                            <a href="https://aiconversationverapp-amnxtmbpg5wtakzvm6srvd.streamlit.app//" class="project-link interactive" target="_blank" rel="noopener noreferrer">Streamlit</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div id="proj-5" class="project-content">
+                    <div class="project-image">
+                        <img src="assets/スクリーンショット 2025-05-14 230604.png" alt="ガントチャート">
+                    </div>
+                    <div class="project-info">
+                        <h3>ガントチャート作成アプリ</h3>
+                        <h2>開発期間：約一週間</h2>
+                        <p>直感的な操作で簡単にガントチャートを作成できるWebアプリケーション。
+                        プロジェクト管理をよりシンプルかつ効率的にします。
+                        ドラッグ＆ドロップでタスクの編集が可能で、進捗状況もリアルタイムで更新できます。</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">HTML/CSS/JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link interactive">GitHub</a>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    
     <section id="contact" class="section">
         <h2 class="section-title masked-text fade-in-section">Contact</h2>
         <div class="contact-container glass-card fade-in-section">
@@ -232,7 +250,7 @@
             <a href="https://github.com/FinalJapan" class="social-link interactive" target="_blank" rel="noopener noreferrer">
                 <i class="fab fa-github"></i>
             </a>
-            <a href="https://x.com/ai_app1018" class="social-link interactive" target="_blank" rel="noopener noreferrer">
+            <a href="https://x.com/Ai1767856647888" class="social-link interactive" target="_blank" rel="noopener noreferrer">
                 <i class="fab fa-x-twitter"></i>
             </a>
         </div>
