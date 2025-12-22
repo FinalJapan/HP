@@ -1,19 +1,5 @@
-document.addEventListener('DOMContentLoaded', () => {
-    // インタラクティブ要素のホバーエフェクト
-    const interactiveElements = document.querySelectorAll('.interactive');
-    interactiveElements.forEach(elem => {
-        elem.addEventListener('mouseenter', () => {
-            cursor.style.transform = 'scale(1.5)';
-            cursorOutline.style.transform = 'scale(1.5)';
-        });
-
-        elem.addEventListener('mouseleave', () => {
-            cursor.style.transform = 'scale(1)';
-            cursorOutline.style.transform = 'scale(1)';
-        });
-    });
-
-    // スクロールアニメーション
+document.addEventListener('DOMContentLoaded', function() {
+        // スクロールアニメーション
     const observerOptions = {
         threshold: 0.1
     };
@@ -53,3 +39,19 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 });
+
+function switchProject(event, projectId) {
+    // Remove active class from all tabs
+    document.querySelectorAll('.project-tab').forEach(tab => {
+        tab.classList.remove('active');
+    });
+    // Add active class to clicked tab
+    event.currentTarget.classList.add('active');
+
+    // Hide all content
+    document.querySelectorAll('.project-content').forEach(content => {
+        content.classList.remove('active');
+    });
+    // Show selected content
+    document.getElementById(projectId).classList.add('active');
+}
